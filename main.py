@@ -6,6 +6,6 @@ if password_length >=8:
 else:
     print("Password is too short")
 
-
-print("Your password is:",password)
 print("Password length: ",len(password))
+print("Your password is:",password)
+
